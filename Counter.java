@@ -1,0 +1,74 @@
+/*
+ *  _____  _               _____                              _          
+ * |  __ \(_)             |  __ \                            (_)         
+ * | |  | |_ _ __   ___   | |  | |_   _ _ __   __ _ _ __ ___  _  ___ ___ 
+ * | |  | | | '_ \ / _ \  | |  | | | | | '_ \ / _` | '_ ` _ \| |/ __/ __|
+ * |__|  | | | | | (_) | | |__| | |_| | | | | (_| | | | | | | | (__\__ \
+ * |_____/|_|_| |_|\___/  |_____/ \__, |_| |_|\__,_|_| |_| |_|_|\___|___/
+ *                                 __/ |                                 
+ *                                |___/                                  
+ *
+ *                  DINO DYNAMICS
+ *
+ *  -----------------------------------------------------
+ *
+ *   Authors : Ssuhaan Jaiin and Purujit Aggarwal
+ *   Project  : PPA Coursework 2
+ *   Date    : 17 Feb 2026
+ *
+ *   Emails  : ssuhaan.jaiin@kcl.ac.uk   (k25057493)
+ *             purujit.aggarwal@kcl.ac.uk (25001897)
+ *
+ */
+
+
+
+public class Counter
+{
+    // A name for this type of simulation participant
+    private final String name;
+    // How many of this type exist in the simulation.
+    private int count;
+
+    /**
+     * Provide a name for one of the simulation types.
+     * @param name  A name, e.g. "TRex".
+     */
+    public Counter(String name)
+    {
+        this.name = name;
+        count = 0;
+    }
+    
+    /**
+     * @return The short description of this type.
+     */
+    public String getName()
+    {
+        return name;
+    }
+
+    /**
+     * @return The current count for this type.
+     */
+    public int getCount()
+    {
+        return count;
+    }
+
+    /**
+     * Increment the current count by one.
+     */
+    public void increment()
+    {
+        count++;
+    }
+    
+    /**
+     * Reset the current count to zero.
+     */
+    public void reset()
+    {
+        count = 0;
+    }
+}
